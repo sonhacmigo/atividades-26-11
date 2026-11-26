@@ -1,0 +1,35 @@
+#caixa {
+width: 150px;
+height: 150px;
+background-color: gray;
+margin: 20px auto;
+border-radius: 8px;
+}
+#azul{
+    background-color: aqua;
+    color: black;
+    width: 120px;
+    height: 80px;
+    border-radius: 8px;
+}
+
+#verde{
+    background-color: green;
+    color: black;
+    width: 120px;
+    height: 80px;
+    border-radius: 8px;
+}
+
+#vermelho{
+    background-color: red;
+    color: black;
+    width: 120px;
+    height: 80px;
+    border-radius: 8px;
+}
+#restaurar{
+    border-radius: 8px;
+    background-color: rgb(165, 165, 165);
+    
+}
